@@ -1,0 +1,6 @@
+{
+  "username": "alice",
+  "completed_modules": ["checkmarx_static_scan"],
+  "uploaded_reports": ["alice_checkmarx_report.json"],
+  "last_active": "2025-08-09T12:34:56Z"
+}

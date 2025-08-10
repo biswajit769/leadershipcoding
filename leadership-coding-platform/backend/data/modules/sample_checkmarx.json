@@ -1,0 +1,20 @@
+{
+  "id": "checkmarx_static_scan",
+  "title": "Static Code Scan Report Analysis",
+  "description": "Analyze a Checkmarx static code scan report to identify and summarize critical vulnerabilities for business decision-making.",
+  "instructions": [
+    "Upload a sample Checkmarx scan report (JSON format).",
+    "Write Python code to parse the report, count vulnerabilities by severity, and flag any critical issues.",
+    "Set the variable 'output' to your summary string or dictionary."
+  ],
+  "sample_report_filename": "sample_checkmarx_report.json",
+  "expected_output_example": {
+    "High": 3,
+    "Medium": 5,
+    "Low": 10,
+    "Critical Issues": [
+      "SQL Injection in UserController.java",
+      "Path Traversal in FileService.py"
+    ]
+  }
+}

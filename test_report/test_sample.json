@@ -1,0 +1,30 @@
+{
+  "scan_date": "2025-08-09T12:00:00Z",
+  "project": "Leadership Portal",
+  "vulnerabilities": [
+    {
+      "id": 1,
+      "type": "SQL Injection",
+      "severity": "High",
+      "file": "UserController.java"
+    },
+    {
+      "id": 2,
+      "type": "Path Traversal",
+      "severity": "High",
+      "file": "FileService.py"
+    },
+    {
+      "id": 3,
+      "type": "Cross-Site Scripting",
+      "severity": "Medium",
+      "file": "Dashboard.js"
+    },
+    {
+      "id": 4,
+      "type": "Information Exposure",
+      "severity": "Low",
+      "file": "config.yaml"
+    }
+  ]
+}
